@@ -1,0 +1,2 @@
+{ "name": "AI Video Studio", "short_name": "AVS", "start_url": "./", "display": "standalone", "background_color": "#0e1020", "theme_color": "#0e1020", "dir": "rtl", "lang": "ar",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
