@@ -1,2 +1,5 @@
 # avs-app-test
-Public static build of AI Video Studio for phone testing. Source repo stays private.
+
+Public test page for AI Video Studio: the built web app only (no source, no keys).
+
+Every file here is generated from a private repository build. Do not edit by hand.
